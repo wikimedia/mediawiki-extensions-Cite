@@ -21,7 +21,6 @@ class WikiEditorResourceModule {
 		$rl->register( [
 			'ext.cite.wikiEditor' => [
 				'localBasePath' => dirname( __DIR__, 3 ) . '/modules',
-				'remoteExtPath' => 'Cite/modules',
 				'scripts' => [
 					'ext.cite.wikiEditor.js',
 				],

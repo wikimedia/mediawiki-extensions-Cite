@@ -71,6 +71,7 @@
 	},
 	"ResourceModules": {
 		"ext.cite.styles": {
+			"localBasePath": "modules",
 			"styles": {
 				"ext.cite.styles.less": {},
 				"ext.cite.print.less": {
@@ -80,13 +81,11 @@
 		},
 		"ext.cite.parsoid.styles": {
 			"localBasePath": "modules/parsoid-styles",
-			"remoteExtPath": "Cite/modules/parsoid-styles",
 			"class": "Cite\\ResourceLoader\\CiteCSSFileModule",
 			"styles": "ext.cite.parsoid.styles.less"
 		},
 		"ext.cite.ux-enhancements": {
 			"localBasePath": "modules",
-			"remoteExtPath": "Cite/modules",
 			"scripts": [
 				"ext.cite.a11y.js",
 				"ext.cite.highlighting.js"
@@ -105,16 +104,11 @@
 			]
 		}
 	},
-	"ResourceFileModulePaths": {
-		"localBasePath": "modules",
-		"remoteExtPath": "Cite/modules"
-	},
 	"ServiceWiringFiles": [
 		"src/ServiceWiring.php"
 	],
 	"QUnitTestModule": {
 		"localBasePath": "tests/qunit",
-		"remoteExtPath": "Cite/tests/qunit",
 		"scripts": [
 			"ext.cite.referencePreviews/createReferenceGateway.test.js",
 			"ext.cite.referencePreviews/isReferencePreviewsEnabled.test.js",

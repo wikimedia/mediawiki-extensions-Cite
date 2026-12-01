@@ -22,7 +22,6 @@ class VisualEditorResourceModule {
 		$veConfig = [
 			'ext.cite.visualEditor' => [
 				'localBasePath' => dirname( __DIR__, 3 ) . '/modules/ve-cite',
-				'remoteExtPath' => 'Cite/modules/ve-cite',
 				'packageFiles' => [
 					'init.js',
 					've.dm.MWDataTransitionHelper.js',

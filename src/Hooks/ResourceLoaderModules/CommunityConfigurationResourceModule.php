@@ -26,7 +26,6 @@ class CommunityConfigurationResourceModule {
 		$rl->register( [
 			'ext.cite.community-configuration' => [
 				'localBasePath' => dirname( __DIR__, 3 ) . '/modules/community-configuration',
-				'remoteExtPath' => 'Cite/modules/community-configuration',
 				'class' => 'MediaWiki\\ResourceLoader\\CodexModule',
 				'dependencies' => [
 					'vue'

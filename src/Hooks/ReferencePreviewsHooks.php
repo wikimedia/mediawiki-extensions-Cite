@@ -62,7 +62,6 @@ class ReferencePreviewsHooks implements
 		$rl->register( [
 			'ext.cite.referencePreviews' => [
 				'localBasePath' => dirname( __DIR__, 2 ) . '/modules/ext.cite.referencePreviews',
-				'remoteExtPath' => 'Cite/modules/ext.cite.referencePreviews',
 				'dependencies' => [
 					'ext.popups.main',
 				],

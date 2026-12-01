@@ -27,7 +27,6 @@ class VisualEditorAutonamesConfigurationResourceModule {
 		$rl->register( [
 			'ext.cite.community-configuration-autoname' => [
 				'localBasePath' => dirname( __DIR__, 3 ) . '/modules/community-configuration',
-				'remoteExtPath' => 'Cite/modules/community-configuration',
 				'messages' => [
 					'cite-configuration-autoname-heading',
 					'cite-configuration-autoname-checkbox-label',

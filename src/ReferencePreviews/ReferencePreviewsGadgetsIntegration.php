@@ -2,7 +2,6 @@
 
 namespace Cite\ReferencePreviews;
 
-use InvalidArgumentException;
 use MediaWiki\Config\Config;
 use MediaWiki\Extension\Gadgets\GadgetRepo;
 use MediaWiki\User\UserIdentity;
@@ -35,17 +34,7 @@ class ReferencePreviewsGadgetsIntegration {
 	}
 
 	private function isGadgetEnabled( UserIdentity $user, string $gadgetName ): bool {
-		if ( $this->gadgetRepo ) {
-			if ( in_array( $gadgetName, $this->gadgetRepo->getGadgetIds() ) ) {
-				try {
-					return $this->gadgetRepo->getGadget( $gadgetName )
-						->isEnabled( $user );
-				} catch ( InvalidArgumentException ) {
-					return false;
-				}
-			}
-		}
-		return false;
+		return $this->gadgetRepo?->getGadgetById( $gadgetName )?->isEnabled( $user ) ?? false;
 	}
 
 	public function isNavPopupsGadgetEnabled( UserIdentity $user ): bool {

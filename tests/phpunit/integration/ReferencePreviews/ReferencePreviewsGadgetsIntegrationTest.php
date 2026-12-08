@@ -3,7 +3,6 @@
 namespace Cite\Tests\Integration\ReferencePreviews;
 
 use Cite\ReferencePreviews\ReferencePreviewsGadgetsIntegration;
-use InvalidArgumentException;
 use MediaWiki\Config\Config;
 use MediaWiki\Config\HashConfig;
 use MediaWiki\Extension\Gadgets\Gadget;
@@ -54,8 +53,9 @@ class ReferencePreviewsGadgetsIntegrationTest extends MediaWikiIntegrationTestCa
 
 		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
 		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [] );
+			->method( 'getGadgetById' )
+			->with( self::NAV_POPUPS_GADGET_NAME )
+			->willReturn( null );
 
 		$this->executeIsNavPopupsGadgetEnabled(
 			$this->createNoOpMock( UserIdentity::class ),
@@ -78,10 +78,7 @@ class ReferencePreviewsGadgetsIntegrationTest extends MediaWikiIntegrationTestCa
 
 		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
 		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [ self::NAV_POPUPS_GADGET_NAME ] );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadget' )
+			->method( 'getGadgetById' )
 			->with( self::NAV_POPUPS_GADGET_NAME )
 			->willReturn( $gadgetMock );
 
@@ -90,29 +87,6 @@ class ReferencePreviewsGadgetsIntegrationTest extends MediaWikiIntegrationTestCa
 			$this->getConfig(),
 			$gadgetRepoMock,
 			self::GADGET_ENABLED
-		);
-	}
-
-	/**
-	 * Test the edge case when GadgetsRepo::getGadget throws an exception
-	 */
-	public function testConflictsWithNavPopupsGadgetWhenGadgetNotExists() {
-		$this->markTestSkippedIfExtensionNotLoaded( 'Gadgets' );
-
-		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [ self::NAV_POPUPS_GADGET_NAME ] );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadget' )
-			->with( self::NAV_POPUPS_GADGET_NAME )
-			->willThrowException( new InvalidArgumentException() );
-
-		$this->executeIsNavPopupsGadgetEnabled(
-			$this->createNoOpMock( UserIdentity::class ),
-			$this->getConfig(),
-			$gadgetRepoMock,
-			self::GADGET_DISABLED
 		);
 	}
 
@@ -129,10 +103,7 @@ class ReferencePreviewsGadgetsIntegrationTest extends MediaWikiIntegrationTestCa
 
 		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
 		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [ $sanitized ] );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadget' )
+			->method( 'getGadgetById' )
 			->with( $sanitized )
 			->willReturn( $gadgetMock );
 

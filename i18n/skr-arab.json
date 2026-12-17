@@ -1,10 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"cite_error": "حوالے دی غلطی: $1",
+	"cite-tracking-category-cite-error": "حوالہ غلطیاں آلے ورقے",
+	"cite-tracking-category-cite-error-desc": "ایں ونکی دے ورقیاں وچ حوالہ ٹیگاں دے ورتݨ وچ غلطیاں ہن۔",
+	"cite-tracking-category-ref-details": "ذیلی حوالے ورتݨ آلے ورقے",
+	"cite-tracking-category-ref-details-desc": "ایں ونکی دے ورقے &lt;ref> ٹیگ دی \"details\" خاصیت ورتیندے ہن۔",
 	"cite-reference-previews-reference": "حوالہ",
 	"cite-reference-previews-book": "کتاب حوالہ",
 	"cite-reference-previews-journal": "رسالہ حوالہ",

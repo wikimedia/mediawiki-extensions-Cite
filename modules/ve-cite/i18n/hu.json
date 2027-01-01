@@ -10,7 +10,8 @@
 			"Misibacsi",
 			"Nyuszika7H",
 			"Tacsipacsi",
-			"ViDam"
+			"ViDam",
+			"Bencemac"
 		]
 	},
 	"visualeditor-cite-tool-name-book": "Könyv",
@@ -33,6 +34,7 @@
 	"cite-ve-dialog-reference-contextitem-extends": "Ez a forráshivatkozás egy meglévő forráshivatkozás további részletekkel kiegészített újrafelhasználása:",
 	"cite-ve-dialog-reference-editing-add-details": "További részleteket adsz ehhez a forráshivatkozáshoz:",
 	"cite-ve-dialog-reference-editing-add-details-placeholder": "Írd vagy másold be ide az információt, amit hozzá szeretnél adni a forráshivatkozáshoz.",
+	"cite-ve-dialog-reference-editing-reused-short": "{{PLURAL:$1|Egy|2=Két|$1}} helyen használva",
 	"cite-ve-dialog-reference-editing-reused": "Ez a forráshivatkozás {{PLURAL:$1|egyszer|2=kétszer|$1 helyen}} szerepel ezen a lapon.",
 	"cite-ve-dialog-reference-editing-reused-long": "Ez a forráshivatkozás {{PLURAL:$1|egyszer|2=kétszer|$1 helyen}} szerepel ezen a lapon. Az itt végrehajtott változtatások mindenhol meg fognak jelenni, ahol ez a hivatkozás használatban van.",
 	"cite-ve-dialog-reference-missing-parent-ref": "Hiányzik az a hivatkozás, amihez ezek a részletek csatlakoznak. Kérjük, távolítsd el a részleteket a lapról, vagy javítsd ki a forrásnézetben.",
